@@ -1,12 +1,18 @@
 # 王爽《汇编语言》第 4 版 · 参考答案
 
-按教材题号查阅第 1 至 3 章的课堂问题、检测点和实验。点击题号直接跳到题解。
+按教材题号查阅第 1 至 5 章的课堂问题、检测点和实验。点击题号直接跳到题解。
 
 | 章节 | 课堂问题 | 检测点 | 实验 |
 | --- | --- | --- | --- |
 | [第 1 章　基础知识](01-basics.md) | — | [1.1 总线与存储容量](01-basics.md#check-11) | — |
 | [第 2 章　寄存器](02-registers.md) | [2.1 至 2.3](02-registers.md#questions) | [2.1 寄存器运算](02-registers.md#check-21) · [2.2 寻址范围](02-registers.md#check-22) · [2.3 IP](02-registers.md#check-23) | [实验 1　Debug 入门](02-registers.md#lab-1) |
 | [第 3 章　寄存器（内存访问）](03-memory.md) | [3.1 至 3.5 读写内存](03-memory.md#questions) · [3.6 至 3.11 栈](03-memory.md#stack) | [3.1 内存与指令](03-memory.md#check-31) · [3.2 逆序复制](03-memory.md#check-32) | [实验 2　内存与栈](03-memory.md#lab-2) |
+| [第 4 章　第一个程序](04-first-program.md) | [4.1、4.2 程序的装入和返回](04-first-program.md#questions) | — | [实验 3　编程、编译、连接、跟踪](04-first-program.md#lab-3) |
+| [第 5 章　[BX] 和 loop 指令](05-bx-loop.md) | [5.1 至 5.4 内存访问与循环](05-bx-loop.md#questions) | — | [实验 4　[bx] 和 loop 的使用](05-bx-loop.md#lab-4) |
+
+第 4 章源码　[程序 4.1](chapter04/1.asm) · [实验 3](chapter04/t1.asm)
+
+第 5 章源码　[全部程序与调试断点](05-bx-loop.md#programs) · [实验 4 ⑴](chapter05/lab4a.asm) · [实验 4 ⑵](chapter05/lab4b.asm) · [实验 4 ⑶](chapter05/lab4c.asm)
 
 ## 查答案前
 

@@ -1,4 +1,4 @@
-[← 上一章](02-registers.md) · [返回目录](README.md)
+[← 上一章](02-registers.md) · [返回目录](README.md) · [下一章 →](04-first-program.md)
 
 # 第 3 章　寄存器（内存访问）
 
@@ -244,4 +244,4 @@ push [6]
 
 中断返回后 SP 恢复，写过的字节仍留在内存中。因此，即使刚执行的指令没有显式写内存，`d 2000:0 f` 也可能显示变化。程序自己的 `push` 还会改变下一次中断使用的栈顶位置。
 
-[← 上一章](02-registers.md) · [返回目录](README.md)
+[← 上一章](02-registers.md) · [返回目录](README.md) · [下一章 →](04-first-program.md)
